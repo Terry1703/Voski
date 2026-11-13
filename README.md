@@ -42,13 +42,13 @@ Make sure you have installed:
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Terry-solidad/Brand-opening.git
 ```
 
 2. Navigate into the project directory:
 
 ```bash
-cd brand-opening
+cd Brand-opening
 ```
 
 3. Install dependencies:
@@ -68,7 +68,7 @@ npm run dev
 ## Project Structure
 
 ```text
-brand-opening/
+Brand-opening/
 ├── public/
 ├── src/
 │   ├── components/
